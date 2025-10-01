@@ -1,8 +1,12 @@
 {
+<<<<<<< HEAD
   "extends": ["config:recommended"],
   "packageRules": [{
       "matchDepTypes": ["devDependencies"],
       "labels": ["ignore-psi-check"], 
       "automerge": true
   }]
+=======
+  "extends": ["config:recommended"]
+>>>>>>> a5530c3 (Initial commit)
 }

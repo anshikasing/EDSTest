@@ -157,7 +157,11 @@ button {
 a:any-link {
   color: var(--link-color);
   text-decoration: none;
+<<<<<<< HEAD
   overflow-wrap: break-word;
+=======
+  word-break: break-word;
+>>>>>>> a5530c3 (Initial commit)
 }
 
 a:hover {
